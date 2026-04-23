@@ -1,0 +1,7 @@
+crawl4ai
+playwright
+pydantic
+langchain-community
+langchain-ollama
+streamlit
+pandas
